@@ -1,0 +1,27 @@
+<svg width="400" height="400" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tiffexx">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF6E6"/>
+      <stop offset="1" stop-color="#FBE9CC"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <!-- stacked tiffin carrier -->
+  <g transform="translate(200 186)">
+    <!-- handle -->
+    <path d="M-40 -96 Q0 -150 40 -96" stroke="#591A11" stroke-width="9" fill="none" stroke-linecap="round"/>
+    <rect x="-46" y="-100" width="92" height="12" rx="6" fill="#591A11"/>
+    <!-- tiers -->
+    <rect x="-52" y="-80" width="104" height="40" rx="10" fill="#F4A91E"/>
+    <rect x="-52" y="-34" width="104" height="40" rx="10" fill="#C2452B"/>
+    <rect x="-52" y="12"  width="104" height="40" rx="10" fill="#F4A91E"/>
+    <!-- tier highlights -->
+    <rect x="-52" y="-80" width="104" height="9" rx="4.5" fill="#ffffff" opacity="0.18"/>
+    <rect x="-52" y="-34" width="104" height="9" rx="4.5" fill="#ffffff" opacity="0.16"/>
+    <rect x="-52" y="12"  width="104" height="9" rx="4.5" fill="#ffffff" opacity="0.18"/>
+    <!-- base clasp -->
+    <rect x="-40" y="56" width="80" height="10" rx="5" fill="#591A11"/>
+  </g>
+  <text x="200" y="320" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="2" fill="#591A11">TIFFEXX</text>
+  <text x="200" y="346" text-anchor="middle" font-family="Nunito, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="0.5" fill="#B07A2E">Freshly prepared</text>
+</svg>
