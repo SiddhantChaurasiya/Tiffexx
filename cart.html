@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Cart — Tiffexx</title>
+
+    <link rel="icon" type="image/x-icon" href="/assets/images/icon-32x32.png" />
+    <link rel="stylesheet" href="/css/styles.css" />
+    <link rel="stylesheet" href="/css/responsive.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+  </head>
+
+  <body data-page="cart">
+    <!-- Checkout Header -->
+    <header class="checkout-header">
+      <div class="container">
+        <div class="checkout-navbar">
+          <button
+            class="back-btn"
+            onclick="history.back()"
+            aria-label="Go back"
+          >
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
+
+          <h1 class="checkout-title">Checkout</h1>
+
+          <ul class="nav-links">
+            <li><a href="/index.html" data-page="home">Home</a></li>
+            <li><a href="/cart.html" data-page="cart">Cart</a></li>
+            <li><a href="#orders" data-page="orders">Orders</a></li>
+            <li><a href="#contact" data-page="contact">Contact</a></li>
+          </ul>
+
+          <div class="nav-right">
+            <button class="icon-btn">
+              <i class="fa-regular fa-bell"></i>
+            </button>
+            <button class="profile-btn">
+              <i class="fa-regular fa-user"></i>
+            </button>
+          </div>
+
+          <button class="menu-toggle"><i class="fa-solid fa-bars"></i></button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Checkout Content -->
+    <main class="checkout-page">
+      <div class="container">
+        <!-- Empty cart state -->
+        <div class="empty-cart-state" id="emptyCartState">
+          <div class="empty-cart-icon">
+            <span style="font-size: 32px; line-height: 1">🛒</span>
+          </div>
+          <h2>Your cart is empty</h2>
+          <p>Add a meal from any kitchen to get started.</p>
+          <a href="/index.html" class="btn-browse">Browse kitchens</a>
+        </div>
+      </div>
+    </main>
+
+    <script src="/js/script.js"></script>
+  </body>
+</html>
